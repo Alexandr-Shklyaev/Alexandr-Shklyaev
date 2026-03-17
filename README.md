@@ -1,6 +1,6 @@
 # Hey, I'm Alexander! 👋
 
-🚀 **Senior Computer Vision Engineer** with 3+ years building production CV systems —
+🚀 **Senior Computer Vision Engineer** with 4+ years building production CV systems —
 from ML model to physical hardware installation.
 
 ## 🔭 About Me
